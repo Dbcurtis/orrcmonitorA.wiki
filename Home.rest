@@ -1,0 +1,39 @@
+Welcome to the orrcmonitorA wiki!
+
+####################
+ORRCMONITOR Overview
+####################
+
+This module is a tool for detecting when the published coordinations for a particular 
+coordination holder, contact, or sponser
+changes.  It executes on a Linux system using bash and python 3.8 and above.
+
+The problem
+____________
+The ORRC.org website ("http://www.orrc.org/") publicly provides coordination 
+information about repeaters in Oregon.
+While the public may read what coordination exist, 
+the Holders, and Contacts may make chages that remove an
+active coordination from the public list without 
+notice to the coordination Holders or Contacts.  
+
+Sometimes there appear to be changes that just happen without 
+the coordination holders or contacts knowing about it.
+
+Approach
+_________
+
+This project:
+  
+  1) periodically scrapes the ORRC website to extract 
+     specific published coordination records
+
+  2) compares the contents of the extracted records 
+     with prior records
+
+  3) if a change will send an email to specified addresses
+     (not yet implemented)
+
+  4) provides a tab delmited file for ** TODO **
+
+The ``README.rst`` and ``README.html`` contain up-to-date information
