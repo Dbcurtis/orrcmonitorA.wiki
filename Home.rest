@@ -36,4 +36,4 @@ This project:
 
   4) provides a tab delmited file for ** TODO **
 
-The ``README.rst`` and ``README.html`` contain up-to-date information
+The ``README.rst`` and ``README.html`` files contain up-to-date information.
